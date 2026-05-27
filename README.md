@@ -1,4 +1,4 @@
-### 👋 Olá! Sou Pedro
+### 👋 Olá! Sou Pedro.
 
 Sou o criador do **[PrismaSecurity](https://github.com/pedrorichil/PrismaSecurity)**, um projeto de antivírus de nova geração que utiliza Inteligência Artificial para detectar ameaças complexas.
 
